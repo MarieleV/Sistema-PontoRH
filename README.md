@@ -1,8 +1,8 @@
 <div align="center">
   <img src="https://img.icons8.com/fluency/96/clock--v1.png" alt="Ícone de Relógio" width="80"/>
-  
+
   <h1>Sistema de Registro de Ponto Eletrônico</h1>
-  
+
   <h3>PAC — Projeto de Aprendizagem Colaborativa Extensionista</h3>
   <p>
     <b>Curso de Engenharia de Software — Católica de Santa Catarina</b><br/>
@@ -10,17 +10,20 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/status-em%20desenvolvimento-yellow?style=for-the-badge" alt="Status: Em Desenvolvimento" />
-    <img src="https://img.shields.io/badge/arquitetura-monolítica%20em%20camadas-blue?style=for-the-badge" alt="Arquitetura Monolítica" />
+    <img src="https://img.shields.io/badge/status-front--end%20%2B%20documenta%C3%A7%C3%A3o-yellow?style=for-the-badge" alt="Status: front-end e documentação" />
+    <img src="https://img.shields.io/badge/arquitetura-monol%C3%ADtica%20em%20camadas-blue?style=for-the-badge" alt="Arquitetura monolítica em camadas" />
   </p>
 
   <p>
     <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-    <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
     <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-    <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  </p>
+  <p>
+    <sub><b>Planejado para o back-end:</b></sub><br/>
+    <img src="https://img.shields.io/badge/Node.js-64748B?style=flat-square&logo=node.js&logoColor=white" alt="Node.js (planejado)" />
+    <img src="https://img.shields.io/badge/Express.js-64748B?style=flat-square&logo=express&logoColor=white" alt="Express.js (planejado)" />
+    <img src="https://img.shields.io/badge/MySQL-64748B?style=flat-square&logo=mysql&logoColor=white" alt="MySQL (planejado)" />
+    <img src="https://img.shields.io/badge/JWT-64748B?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT (planejado)" />
   </p>
 </div>
 
@@ -30,7 +33,7 @@
 
 ### 📑 Sumário
 
-[Descrição Geral](#-descrição-geral) • [Gestão do Projeto](#-gestão-do-projeto) • [Objetivo Geral](#-objetivo-geral) • [Público-alvo](#-público-alvo-e-principais-funcionalidades) • [Justificativa](#-justificativa) • [Telas Principais](#%EF%B8%8F-telas-principais) • [Ambiente de Desenvolvimento](#%EF%B8%8F-requisitos-para-preparar-o-ambiente-de-desenvolvimento) • [Requisitos (RF e RNF)](#-requisitos-funcionais-rf) • [Arquitetura](#%EF%B8%8F-arquitetura-do-sistema) • [Fluxos de Negócio](#-fluxos-de-negócio-resumidos)
+[Descrição Geral](#-descrição-geral) • [Status do Projeto](#-status-do-projeto) • [Gestão do Projeto](#-gestão-do-projeto) • [Objetivo Geral](#-objetivo-geral) • [Público-alvo](#-público-alvo-e-principais-funcionalidades) • [Justificativa](#-justificativa) • [Telas Principais](#%EF%B8%8F-telas-principais) • [Como Executar](#%EF%B8%8F-como-executar-o-front-end) • [Requisitos (RF e RNF)](#-requisitos-funcionais-rf) • [Arquitetura](#%EF%B8%8F-arquitetura-do-sistema) • [Fluxos de Negócio](#-fluxos-de-negócio-resumidos)
 
 </div>
 
@@ -40,13 +43,30 @@
 
 O projeto propõe um sistema corporativo de **registro de ponto eletrônico**, focado em simplificar e organizar a gestão da jornada dos colaboradores.
 
-A plataforma permite que:
+A plataforma foi especificada para que:
 - Funcionários registrem batidas de entrada, pausa, retorno e saída.
-- Consultem histórico de batidas.
+- Consultem o histórico de batidas.
 - Enviem justificativas (ausência ou esquecimento).
-- O RH monitore registros em tempo real, aprove/rejeite justificativas, faça ajustes e exporte relatórios em PDF.
+- O RH monitore registros, aprove/rejeite justificativas, faça ajustes e exporte relatórios em PDF.
 
 O sistema busca garantir **transparência, confiabilidade e agilidade** na gestão de frequência, com **segurança** e **controle de acesso** por perfil de usuário.
+
+> Este repositório contém a **documentação completa do projeto** (requisitos, arquitetura, fluxos) e a **implementação do front-end**. O back-end está especificado, mas ainda não foi implementado. Veja o [Status do Projeto](#-status-do-projeto).
+
+---
+
+## 📊 Status do Projeto
+
+<!-- AJUSTE: confira e atualize os status conforme o estado real de cada item. -->
+
+| Item | Status |
+| :--- | :--- |
+| Levantamento de requisitos (RF e RNF) | ✅ Concluído |
+| Protótipo de telas (Figma) | ✅ Concluído |
+| Documentação de arquitetura e fluxos | ✅ Concluído |
+| Front-end (React + Tailwind) | 🚧 Em desenvolvimento |
+| Back-end (API, autenticação, regras de negócio) | 📋 Planejado |
+| Banco de dados (MySQL) | 📋 Planejado |
 
 ---
 
@@ -55,18 +75,18 @@ O sistema busca garantir **transparência, confiabilidade e agilidade** na gest�
 | Ferramenta | Descrição e Acesso |
 | :---: | :--- |
 | 📌 **Trello** | [Quadro de Tarefas Kanban](https://trello.com/invite/b/68bb0c0ee781a1a13dde298f/ATTI167e8d398c9f79057de7b6074c39a4c0BEED7813/sistema-de-batida-de-ponto-pac) |
-| 🧩 **Jira** | [Gestão Ágil e Backlog](https://mariele-silva.atlassian.net/jira/software/projects/SPP/code?atlOrigin=eyJpIjoiZjEwMmJhNjhlYzM2NGVhYmI4YTRiZjY5NGE5MTg1NWUiLCJwIjoiaiJ9) |
+| 🧩 **Jira** | [Gestão Ágil e Backlog](https://mariele-silva.atlassian.net/jira/software/projects/SPP/code) |
 | 🎨 **Figma** | [Protótipo e Design UI/UX](https://www.figma.com/design/sXEnL56V3endmL5zdTqlTx/Consulth-Gerencimento-de-Ponto?node-id=0-1&m=dev&t=shpo0fjc9OVQwWEU-1) |
 
 ---
 
 ## 🎯 Objetivo Geral
 
-Disponibilizar uma plataforma **centralizada e automatizada** para registro de ponto, garantindo:
+Disponibilizar uma plataforma **centralizada e automatizada** para registro de ponto, com os seguintes objetivos:
 - Registro rápido (entrada, pausa, retorno e saída)
 - Histórico acessível
 - Envio de justificativas
-- Painel de monitoramento em tempo real
+- Painel de monitoramento
 - Aprovação/rejeição de justificativas
 - Ajustes manuais pelo RH
 - Relatórios em PDF
@@ -93,7 +113,7 @@ Disponibilizar uma plataforma **centralizada e automatizada** para registro de p
 
 ### 🛡️ RH / Administrador
 
-- Dashboard de batidas em tempo real
+- Dashboard de batidas
 - Notificações de pontos ausentes ou inconsistentes
 - Aprovar/rejeitar justificativas
 - Ajustar registros manualmente
@@ -114,7 +134,9 @@ O PAC foi desenvolvido com o objetivo de atender a uma necessidade identificada 
 
 ## 📱 Descrição do App
 
-O projeto consiste em uma aplicação web para registro e gerenciamento de ponto eletrônico, em que os funcionários podem realizar batidas de entrada e saída, visualizar seus registros e enviar justificativas, e o setor de RH — que possui acesso administrativo — consegue consultar frequências, editar batidas, avaliar justificativas enviadas pelos funcionários e gerar relatórios.
+O sistema é uma aplicação web em que os funcionários realizam batidas de entrada e saída, visualizam seus registros e enviam justificativas, enquanto o setor de RH — com acesso administrativo — consulta frequências, edita batidas, avalia justificativas e gera relatórios.
+
+Nesta etapa do projeto, as telas do fluxo principal estão implementadas no front-end, conforme mostrado a seguir.
 
 ---
 
@@ -148,25 +170,40 @@ O projeto consiste em uma aplicação web para registro e gerenciamento de ponto
 
 #### Tela de Justificativas Aceitas
 <img width="700" alt="Tela de Justificativas Aceitas" src="https://github.com/user-attachments/assets/287f50bb-2dff-41f6-836b-d682ab0b6783" />
+<br/><sub>Exibe as justificativas aprovadas pelo RH.</sub>
 
 </div>
 
 ---
 
-## ⚙️ Requisitos para Preparar o Ambiente de Desenvolvimento
+## 📂 Estrutura do Repositório
 
-**Ferramentas Necessárias:**
-- Node.js + React + Tailwind
-- NPM
-- MySQL
-- Git
+<!-- AJUSTE: confira o conteúdo de cada pasta e descreva-o com precisão. -->
 
-**Passos Básicos:**
-1. Clonar o repositório.
-2. Instalar dependências com `npm install`.
-3. Configurar o arquivo `.env` com credenciais do banco e JWT.
-4. Criar o banco de dados e rodar o script de criação das tabelas.
-5. Iniciar o servidor com `npm start`.
+```text
+.
+├── SISTEMA-PONTO-DOCUMENTOS/   # Documentação do projeto
+├── sistema-ponto/              # Front-end (React + Tailwind)
+├── LICENSE
+└── README.md
+```
+
+---
+
+## ⚙️ Como Executar o Front-end
+
+<!-- AJUSTE: confira o nome do script (npm start ou npm run dev) e se as telas usam dados simulados. -->
+
+**Ferramentas necessárias:** Node.js, NPM e Git.
+
+```bash
+git clone https://github.com/MarieleV/Sistema-PontoRH.git
+cd Sistema-PontoRH/sistema-ponto
+npm install
+npm run dev
+```
+
+> O back-end ainda não foi implementado. Portanto, a aplicação roda apenas com o front-end, sem persistência real de dados nem autenticação por JWT.
 
 ---
 
@@ -205,25 +242,23 @@ O projeto consiste em uma aplicação web para registro e gerenciamento de ponto
 
 ## 🏗️ Arquitetura do Sistema
 
-O sistema será desenvolvido com **arquitetura monolítica em camadas**, garantindo separação lógica entre:
+O sistema foi projetado com **arquitetura monolítica em camadas**, garantindo separação lógica entre:
 
 | Camada | Responsabilidade |
 | :---: | :--- |
-| **Apresentação (Front-end)** | Interface gráfica, envia requisições ao backend e exibe resultados. |
+| **Apresentação (Front-end)** | Interface gráfica, envia requisições ao back-end e exibe resultados. |
 | **Negócio (Back-end/Lógica)** | Aplica regras de negócio, incluindo: **Autenticação** (gerenciamento de usuários e segurança com JWT), **Registro de ponto** (marcação e validação de horários), **Gestão de usuários** e **Relatórios**. |
 | **Dados (Banco de Dados)** | Armazenamento de usuários (funcionários e administradores), registros de batidas de ponto e relatórios. |
 
----
+### Planejamento de Infraestrutura
 
-## 🧱 Planejamento de Infraestrutura
-
-| Camada | Tecnologia |
-| :--- | :--- |
-| **Banco de Dados** | MySQL |
-| **Backend** | Node.js com Express |
-| **Frontend** | JavaScript (React.js) |
-| **Autenticação** | JWT (JSON Web Token) |
-| **Controle de Versão** | Git / GitHub |
+| Camada | Tecnologia | Status |
+| :--- | :--- | :---: |
+| **Frontend** | JavaScript (React.js) + Tailwind CSS | 🚧 |
+| **Backend** | Node.js com Express | 📋 |
+| **Banco de Dados** | MySQL | 📋 |
+| **Autenticação** | JWT (JSON Web Token) | 📋 |
+| **Controle de Versão** | Git / GitHub | ✅ |
 
 ---
 
@@ -234,8 +269,8 @@ O sistema será desenvolvido com **arquitetura monolítica em camadas**, garanti
 <br>
 
 1. Colaborador faz login.
-2. Validação de rede/IP e geolocalização.
-3. Registro aceito ou recusado.
+2. Registro de batida (entrada, pausa, retorno ou saída).
+3. *(Planejado)* Validação de rede/IP e geolocalização antes de aceitar ou recusar o registro.
 
 </details>
 
@@ -264,8 +299,12 @@ O sistema será desenvolvido com **arquitetura monolítica em camadas**, garanti
 
 ## 🚀 Funcionalidades Futuras
 
-- [ ] Validação de IP.
-- [ ] Upload de documentos (atestados e justificativas).
+<!-- AJUSTE: "Upload de documentos" aparece nos fluxos e na tela de ajuste. Confirme se o que falta é o armazenamento no back-end. -->
+
+- [ ] Implementação do back-end (API REST, autenticação JWT e regras de negócio).
+- [ ] Persistência em MySQL.
+- [ ] Validação de IP e geolocalização.
+- [ ] Upload e armazenamento de documentos (atestados e justificativas).
 - [ ] Notificações automáticas (alertas de ponto não registrado, inconsistências, etc.).
 - [ ] Relatórios avançados (Excel, filtros por setor/período).
 - [ ] Logs detalhados de auditoria para fins legais.
